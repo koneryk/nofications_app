@@ -1,8 +1,13 @@
 <script setup lang="ts">
-import MainPage from "./views/MainPage.vue";
+async function loaddata() {
+  return await fetch('/task');
+}
+console.log(loaddata);
 </script>
 
 <template>
 
-  <MainPage></MainPage>
 </template>
+<style scoped>
+
+</style>
